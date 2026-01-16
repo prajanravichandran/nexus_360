@@ -1,0 +1,22 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: subsidy-analyzer-service
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: subsidy-analyzer-service-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "*"
+
+ai:
+  engine:
+    url: http://localhost:8000
+
+logging:
+  level:
+    com.tcs.nexus360: INFO

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.tcs.nexus360</groupId>
+    <artifactId>nexus360-parent</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <name>NEXUS-360 Parent POM</name>
+    <description>Parent POM for NEXUS-360 microservices</description>
+
+    <modules>
+        <module>common</module>
+        <module>api-gateway</module>
+        <module>user-service</module>
+        <module>trust-score-service</module>
+        <module>fraud-detection-service</module>
+        <module>subsidy-analyzer-service</module>
+        <module>graph-relationship-service</module>
+    </modules>
+
+    <properties>
+        <java.version>17</java.version>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+</project>

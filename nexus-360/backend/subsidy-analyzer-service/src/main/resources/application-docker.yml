@@ -1,0 +1,18 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: subsidy-analyzer-service
+  kafka:
+    bootstrap-servers: kafka:9092
+    consumer:
+      group-id: subsidy-analyzer-service-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "*"
+
+ai:
+  engine:
+    url: http://ai-engine:8000
